@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/Dev-Ulises/Dev-Ulises/blob/main/PC.jpeg" width="100%"/>
+<img src="https://github.com/Dev-Ulises/Dev-Ulises/blob/main/BG2.jpeg" width="100%"/>
 
 </div>
 
