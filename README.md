@@ -1,1 +1,5 @@
-# Hola, mi nombre es Ulises 👋
+# Hello, my name is Ulises 👋
+### Programming & Networking
+---
+### About me
+I'm studting IT
