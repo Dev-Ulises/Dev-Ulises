@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/Dev-Ulises/Dev-Ulises/blob/main/banner.png" width="100%"/>
+<img src="https://github.com/Dev-Ulises/Dev-Ulises/blob/main/Banner.jpeg" width="100%"/>
 </div>
 
 # Hi, I'm Ulises 👋
